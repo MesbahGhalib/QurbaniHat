@@ -1,6 +1,6 @@
 import Link from "next/link";
 import React from "react";
-import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaFacebookF, FaInstagram } from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -15,8 +15,8 @@ const Footer = () => {
 
         <div>
           <h2 className="mb-3 font-semibold text-white">Contact Info</h2>
-          <p className="text-sm">Support: +880 1700-000000</p>
-          <p className="text-sm">Email: support@qurbanihat.com</p>
+          <p className="text-sm">Support: +880 1717 136140</p>
+          <p className="text-sm">Email: mesbah.ghalib@gmail.com</p>
           <p className="text-sm">Location: Dhaka, Bangladesh</p>
         </div>
 
@@ -35,14 +35,11 @@ const Footer = () => {
             </Link>
           </div>
           <div className="flex items-center gap-2">
-            <Link href="#" className="rounded-md border border-slate-500 bg-white/10 p-2.5 text-white transition hover:bg-white/20">
+            <Link href="https://www.facebook.com/FreelancerMesbahGhalib/" target="_blank" rel="noopener noreferrer" className="rounded-md border border-slate-500 bg-white/10 p-2.5 text-white transition hover:bg-white/20">
               <FaFacebookF />
             </Link>
-            <Link href="#" className="rounded-md border border-slate-500 bg-white/10 p-2.5 text-white transition hover:bg-white/20">
+            <Link href="https://www.instagram.com/mesbahghalib/" target="_blank" rel="noopener noreferrer" className="rounded-md border border-slate-500 bg-white/10 p-2.5 text-white transition hover:bg-white/20">
               <FaInstagram />
-            </Link>
-            <Link href="#" className="rounded-md border border-slate-500 bg-white/10 p-2.5 text-white transition hover:bg-white/20">
-              <FaYoutube />
             </Link>
           </div>
         </div>

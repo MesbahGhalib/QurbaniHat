@@ -1,99 +1,104 @@
 # QurbaniHat
 
-A modern livestock booking platform where users can explore Qurbani animals (cow/goat), view details, and place bookings after authentication.
+QurbaniHat is a livestock booking platform where users can explore Qurbani animals, compare details, and place bookings after authentication. The project focuses on a clean marketplace experience for cow and goat listings.
 
-## Live URL
+## Live Links
 
-`https://qurbanihat-assignment-a8.vercel.app`
+- Live site: https://qurbanihat-assignment-a8.vercel.app/
+- GitHub repository: https://github.com/CreativeGhalib/QurbaniHat
 
-## Project Purpose
+## Screenshot
 
-QurbaniHat helps users compare animals with transparent pricing, breed, weight, and location data, then securely book their preferred option after logging in.
-
-## Key Features
-
-- Responsive layout for mobile, tablet, and desktop
-- Home page with hero, featured animals, Qurbani tips, top breeds, and extra safety section
-- All Animals page with sorting by price (low to high / high to low)
-- Private animal details page with booking form
-- Booking success toast and form reset on submit (no DB/localStorage booking persistence)
-- Email/password login and registration
-- Google social login
-- Private profile page with logged-in user data
-- Update profile information route (name and image) using Better Auth `update-user` flow
-- Global loading and custom not-found page
-
-## Routes
-
-### Public Routes
-
-- `/`
-- `/animals`
-- `/login`
-- `/register`
-
-### Private Routes
-
-- `/details-page/[id]`
-- `/my-profile`
-- `/my-profile/update`
+![QurbaniHat animal preview](./public/assets/deshi-shahi-cow.png)
 
 ## Tech Stack
 
-- Next.js 16 (App Router)
+- Next.js 16
 - React 19
-- JavaScript (JSX)
+- JavaScript
 - Tailwind CSS 4
 - DaisyUI 5
 - Better Auth
 - MongoDB Atlas
 
-## NPM Packages Used
+## Main Features
 
+- Home page with hero, featured animals, Qurbani tips, and top breeds
+- All Animals page with price sorting
+- Animal details page with booking form
+- Email/password login and registration
+- Google social login
+- Protected profile and update profile pages
+- Global loading state and custom not-found page
+- Responsive layout for mobile, tablet, and desktop
+
+## Dependencies
+
+Main runtime dependencies from `package.json`:
+
+- `next`
+- `react`, `react-dom`
 - `better-auth`
 - `@better-auth/mongo-adapter`
 - `mongodb`
 - `react-hook-form`
 - `react-hot-toast`
 - `react-icons`
+- `react-fast-marquee`
 - `animate.css`
 - `date-fns`
 
-## Environment Variables
+Development dependencies:
 
-Create a `.env.local` file in the root and set:
-
-```env
-MONGO_URI=
-BETTER_AUTH_SECRET=
-BETTER_AUTH_URL=
-NEXT_PUBLIC_APP_URL=
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
-```
-
-Use `.env.example` as a template.
+- `tailwindcss`
+- `@tailwindcss/postcss`
+- `daisyui`
+- `eslint`
+- `eslint-config-next`
 
 ## Run Locally
 
+Clone the repository:
+
+```bash
+git clone https://github.com/CreativeGhalib/QurbaniHat.git
+cd QurbaniHat
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Create a `.env.local` file:
+
+```env
+MONGO_URI=mongodb://127.0.0.1:27017/qurbanihat
+BETTER_AUTH_SECRET=replace-this-dev-secret
+BETTER_AUTH_URL=http://localhost:3000
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+```
+
+Start the development server:
+
+```bash
 npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+npm start
 ```
 
 ## Deployment Notes
 
-- Deploy on Vercel or Render
-- Set all environment variables in deployment dashboard
-- Private routes are protected and reload-safe
+The app is deployed on Vercel. Add the same environment variables in the deployment dashboard and configure Google OAuth callback URL:
 
-## Google OAuth Setup Checklist
-
-- In Google Cloud Console, set app audience and required app details.
-- Add authorized JavaScript origin:
-  - `https://qurbanihat-assignment-a8.vercel.app`
-- Add authorized redirect URI:
-  - `https://qurbanihat-assignment-a8.vercel.app/api/auth/callback/google`
-- Add privacy and terms links using:
-  - `/privacy-policy`
-  - `/terms`
+```text
+https://qurbanihat-assignment-a8.vercel.app/api/auth/callback/google
+```

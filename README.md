@@ -1,15 +1,15 @@
 # QurbaniHat
 
-QurbaniHat is a livestock booking platform where users can explore Qurbani animals, compare details, and place bookings after authentication. The project focuses on a clean marketplace experience for cow and goat listings.
+QurbaniHat is a livestock marketplace demo. Visitors can compare animals and try a booking form. This repository uses JSON for sample listings and MongoDB for accounts. The form demonstrates client-side validation and confirmation. It does not persist a booking. The deployed demo has some different screens.
 
 ## Live Links
 
 - Live site: https://qurbanihat-assignment-a8.vercel.app/
-- GitHub repository: https://github.com/CreativeGhalib/QurbaniHat
+- GitHub repository: https://github.com/MesbahGhalib/QurbaniHat
 
 ## Screenshot
 
-![QurbaniHat animal preview](./public/assets/deshi-shahi-cow.png)
+![QurbaniHat homepage](https://raw.githubusercontent.com/MesbahGhalib/MesbahGhalib/main/assets/project-screenshots/qurbanihat.png)
 
 ## Tech Stack
 
@@ -61,7 +61,7 @@ Development dependencies:
 Clone the repository:
 
 ```bash
-git clone https://github.com/CreativeGhalib/QurbaniHat.git
+git clone https://github.com/MesbahGhalib/QurbaniHat.git
 cd QurbaniHat
 ```
 
@@ -102,3 +102,7 @@ The app is deployed on Vercel. Add the same environment variables in the deploym
 ```text
 https://qurbanihat-assignment-a8.vercel.app/api/auth/callback/google
 ```
+
+## What I would improve
+
+I would check availability on the server, save confirmed requests, return a reference number and cover the workflow with tests for repeat submissions.
